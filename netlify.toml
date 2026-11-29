@@ -1,0 +1,7 @@
+# Plain static site: a single self-contained HTML page (inline CSS/JS),
+# with no framework, no package manager and no dependencies.
+# The page isn't named index.html, so the build step copies it to
+# dist/index.html, which makes it load at the site root.
+[build]
+  command = "mkdir -p dist && cp 'SIAKAD Mini (1).html' dist/index.html"
+  publish = "dist"
